@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="Square One Construction & Projects">
+  <!-- Blue L: top edge + left edge -->
+  <path fill="#32a1e3" d="M16 16 H244 V58 H58 V244 H16 Z"/>
+  <!-- Black L: right edge + bottom edge -->
+  <path fill="#0b0e15" d="M244 16 V244 H16 V202 H202 V16 Z"/>
+  <!-- White center panel -->
+  <rect fill="#ffffff" x="58" y="58" width="144" height="144"/>
+  <!-- numeral 1 -->
+  <rect fill="#0b0e15" x="118" y="92" width="30" height="92"/>
+  <path fill="#0b0e15" d="M118 112 V92 L100 104 V124 Z"/>
+  <rect fill="#0b0e15" x="96" y="170" width="74" height="20"/>
+  <!-- blue folded corner -->
+  <path fill="#32a1e3" d="M100 104 L118 92 V112 Z"/>
+</svg>
